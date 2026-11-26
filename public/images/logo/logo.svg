@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f3d078" />
+      <stop offset="50%" stop-color="#d4af37" />
+      <stop offset="100%" stop-color="#996515" />
+    </linearGradient>
+    <linearGradient id="pinkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8a5c2" />
+      <stop offset="100%" stop-color="#e85d88" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#d4af37" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Crown on Top -->
+  <g transform="translate(150, 22) scale(0.75)" filter="url(#glow)">
+    <!-- Crown base -->
+    <path d="M-28,8 C-10,12 10,12 28,8 L24,15 C8,18 -8,18 -24,15 Z" fill="url(#goldGrad)" />
+    <!-- Crown jewels / points -->
+    <path d="M-28,8 L-22,-14 L-9,0 L0,-22 L9,0 L22,-14 L28,8 Z" fill="url(#goldGrad)" />
+    <!-- Crown top pearls -->
+    <circle cx="-22" cy="-16" r="3" fill="#fff5d1" />
+    <circle cx="0" cy="-24" r="4" fill="#fff5d1" />
+    <circle cx="22" cy="-16" r="3" fill="#fff5d1" />
+    <circle cx="-9" cy="0" r="2" fill="#e85d88" />
+    <circle cx="9" cy="0" r="2" fill="#e85d88" />
+    <circle cx="0" cy="5" r="2.5" fill="#fff" />
+  </g>
+
+  <!-- Main Brand Name "FZ" -->
+  <text x="150" y="78" text-anchor="middle" font-family="'Playfair Display', 'Cinzel', 'Georgia', serif" font-weight="800" font-size="52" fill="#2d1d29" letter-spacing="4">
+    FZ
+  </text>
+
+  <!-- Subtitle "Accessories" -->
+  <text x="150" y="98" text-anchor="middle" font-family="'Montserrat', 'Tajawal', sans-serif" font-weight="600" font-size="14" fill="#884d66" letter-spacing="6">
+    ACCESSORIES
+  </text>
+
+  <!-- Small Heart / Diamond Accents -->
+  <g transform="translate(150, 108)">
+    <path d="M0,0 C-2,-3 -6,-3 -6,0 C-6,3 0,6 0,6 C0,6 6,3 6,0 C6,-3 2,-3 0,0 Z" fill="url(#pinkGrad)" />
+  </g>
+</svg>

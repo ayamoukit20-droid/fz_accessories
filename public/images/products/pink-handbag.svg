@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <radialGradient id="silkBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff5f7" />
+      <stop offset="60%" stop-color="#fce7ec" />
+      <stop offset="100%" stop-color="#f8d1dc" />
+    </radialGradient>
+    <linearGradient id="bagPink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbcfe8" />
+      <stop offset="40%" stop-color="#f472b6" />
+      <stop offset="100%" stop-color="#db2777" />
+    </linearGradient>
+    <linearGradient id="flapPink" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f9a8d4" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faecc5" />
+      <stop offset="40%" stop-color="#dfb15b" />
+      <stop offset="80%" stop-color="#aa7c11" />
+      <stop offset="100%" stop-color="#faecc5" />
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#884d66" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <rect width="500" height="500" fill="url(#silkBg)" rx="16" />
+
+  <g transform="translate(250, 270)" filter="url(#shadow)">
+    <!-- Top Handle -->
+    <path d="M-60,-80 C-60,-170 60,-170 60,-80" fill="none" stroke="url(#bagPink)" stroke-width="22" stroke-linecap="round" />
+    <path d="M-60,-80 C-60,-170 60,-170 60,-80" fill="none" stroke="url(#gold)" stroke-width="4" stroke-dasharray="8,6" opacity="0.8" />
+    
+    <!-- Handle Gold Buckles -->
+    <rect x="-70" y="-85" width="20" height="18" rx="4" fill="url(#gold)" />
+    <rect x="50" y="-85" width="20" height="18" rx="4" fill="url(#gold)" />
+
+    <!-- Bag Main Body Trapezoid -->
+    <path d="M-130,-70 L130,-70 L160,120 C160,135 145,145 130,145 L-130,145 C-145,145 -160,135 -160,120 Z" fill="url(#bagPink)" stroke="#fbcfe8" stroke-width="2" />
+
+    <!-- Quilted / Stitched Diamond Pattern on Body -->
+    <g opacity="0.25" stroke="#ffffff" stroke-width="2">
+      <line x1="-120" y1="-50" x2="40" y2="130" />
+      <line x1="-80" y1="-70" x2="80" y2="130" />
+      <line x1="-40" y1="-70" x2="120" y2="130" />
+      <line x1="0" y1="-70" x2="150" y2="110" />
+
+      <line x1="120" y1="-50" x2="-40" y2="130" />
+      <line x1="80" y1="-70" x2="-80" y2="130" />
+      <line x1="40" y1="-70" x2="-120" y2="130" />
+      <line x1="0" y1="-70" x2="-150" y2="110" />
+    </g>
+
+    <!-- Front Envelope Flap -->
+    <path d="M-130,-70 L130,-70 L110,40 L0,80 L-110,40 Z" fill="url(#flapPink)" stroke="#f472b6" stroke-width="2" filter="url(#shadow)" />
+    <path d="M-125,-65 L125,-65 L105,35 L0,74 L-105,35 Z" fill="none" stroke="#fbcfe8" stroke-width="1.5" stroke-dasharray="5,4" />
+
+    <!-- Gold Lock with FZ Crown Clasp -->
+    <rect x="-24" y="55" width="48" height="42" rx="10" fill="url(#gold)" stroke="#faecc5" stroke-width="2" />
+    <circle cx="0" cy="76" r="8" fill="#db2777" />
+    <circle cx="0" cy="76" r="4" fill="url(#gold)" />
+    <!-- Crown on clasp -->
+    <path d="M-10,65 L-7,60 L-3,63 L0,58 L3,63 L7,60 L10,65 Z" fill="#27272a" />
+
+    <!-- Hanging Gold Charm Key / Tag -->
+    <path d="M-60,-65 Q-85,-20 -75,25" fill="none" stroke="url(#gold)" stroke-width="2.5" />
+    <circle cx="-75" cy="32" r="10" fill="url(#gold)" />
+    <text x="-75" y="35" font-size="7" font-weight="bold" fill="#27272a" text-anchor="middle" font-family="serif">FZ</text>
+  </g>
+</svg>

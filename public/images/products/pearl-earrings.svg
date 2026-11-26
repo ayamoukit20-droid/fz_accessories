@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <radialGradient id="silkBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff5f7" />
+      <stop offset="60%" stop-color="#fce7ec" />
+      <stop offset="100%" stop-color="#f8d1dc" />
+    </radialGradient>
+    <radialGradient id="pearlShine" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="25%" stop-color="#fff5f7" />
+      <stop offset="70%" stop-color="#f8d7e0" />
+      <stop offset="100%" stop-color="#deb0bf" />
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faecc5" />
+      <stop offset="40%" stop-color="#dfb15b" />
+      <stop offset="80%" stop-color="#aa7c11" />
+      <stop offset="100%" stop-color="#faecc5" />
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#884d66" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <rect width="500" height="500" fill="url(#silkBg)" rx="16" />
+
+  <!-- Pair of Earrings -->
+  <!-- Left Earring -->
+  <g transform="translate(180, 220)" filter="url(#shadow)">
+    <!-- Gold Stud Crown / Flower -->
+    <circle cx="0" cy="-60" r="14" fill="url(#gold)" />
+    <circle cx="0" cy="-60" r="6" fill="#ffffff" />
+    <!-- Connector Link -->
+    <line x1="0" y1="-46" x2="0" y2="-10" stroke="url(#gold)" stroke-width="3.5" />
+    <circle cx="0" cy="-28" r="4" fill="url(#gold)" />
+    <circle cx="0" cy="-28" r="2" fill="#ffffff" />
+    <!-- Gold Pearl Cap with Filigree -->
+    <path d="M-22,-6 C-22,-20 22,-20 22,-6 Z" fill="url(#gold)" stroke="#faecc5" stroke-width="1.5" />
+    <!-- Luminous Drop Pearl -->
+    <ellipse cx="0" cy="38" rx="28" ry="38" fill="url(#pearlShine)" />
+    <!-- Luster Reflection Highlights -->
+    <ellipse cx="-8" cy="22" rx="8" ry="12" fill="#ffffff" opacity="0.85" />
+    <ellipse cx="10" cy="50" rx="4" ry="7" fill="#ffffff" opacity="0.4" />
+  </g>
+
+  <!-- Right Earring -->
+  <g transform="translate(320, 220)" filter="url(#shadow)">
+    <!-- Gold Stud Crown / Flower -->
+    <circle cx="0" cy="-60" r="14" fill="url(#gold)" />
+    <circle cx="0" cy="-60" r="6" fill="#ffffff" />
+    <!-- Connector Link -->
+    <line x1="0" y1="-46" x2="0" y2="-10" stroke="url(#gold)" stroke-width="3.5" />
+    <circle cx="0" cy="-28" r="4" fill="url(#gold)" />
+    <circle cx="0" cy="-28" r="2" fill="#ffffff" />
+    <!-- Gold Pearl Cap with Filigree -->
+    <path d="M-22,-6 C-22,-20 22,-20 22,-6 Z" fill="url(#gold)" stroke="#faecc5" stroke-width="1.5" />
+    <!-- Luminous Drop Pearl -->
+    <ellipse cx="0" cy="38" rx="28" ry="38" fill="url(#pearlShine)" />
+    <!-- Luster Reflection Highlights -->
+    <ellipse cx="-8" cy="22" rx="8" ry="12" fill="#ffffff" opacity="0.85" />
+    <ellipse cx="10" cy="50" rx="4" ry="7" fill="#ffffff" opacity="0.4" />
+  </g>
+</svg>

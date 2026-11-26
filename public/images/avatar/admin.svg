@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fed7e2" />
+      <stop offset="100%" stop-color="#fbb6ce" />
+    </linearGradient>
+    <clipPath id="circleClip">
+      <circle cx="60" cy="60" r="56" />
+    </clipPath>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="#fff" stroke="#f687b3" stroke-width="3"/>
+  <circle cx="60" cy="60" r="56" fill="url(#bg)"/>
+  
+  <g clip-path="url(#circleClip)">
+    <!-- Hijab black wrap -->
+    <path d="M25,50 C25,25 40,15 60,15 C80,15 95,25 95,50 C95,75 90,95 85,115 L35,115 C30,95 25,75 25,50 Z" fill="#1a1a1a" />
+    <!-- Face skin -->
+    <ellipse cx="60" cy="55" rx="20" ry="24" fill="#fbd38d" />
+    <!-- Eyes -->
+    <ellipse cx="52" cy="52" rx="3.5" ry="4" fill="#2d3748" />
+    <circle cx="53.5" cy="50.5" r="1.2" fill="#fff" />
+    <ellipse cx="68" cy="52" rx="3.5" ry="4" fill="#2d3748" />
+    <circle cx="69.5" cy="50.5" r="1.2" fill="#fff" />
+    <!-- Eyelashes & Brows -->
+    <path d="M47,46 Q52,43 57,46" stroke="#1a202c" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <path d="M63,46 Q68,43 73,46" stroke="#1a202c" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+    <!-- Blush -->
+    <circle cx="48" cy="60" r="4" fill="#fc8181" opacity="0.4" />
+    <circle cx="72" cy="60" r="4" fill="#fc8181" opacity="0.4" />
+    <!-- Lips -->
+    <path d="M55,67 Q60,70 65,67 Q60,73 55,67 Z" fill="#e53e3e" />
+    <!-- Chic Sunglasses on head -->
+    <g transform="translate(60, 28) scale(0.6)">
+      <rect x="-40" y="-12" width="34" height="24" rx="8" fill="#2d3748" stroke="#d4af37" stroke-width="2.5"/>
+      <rect x="6" y="-12" width="34" height="24" rx="8" fill="#2d3748" stroke="#d4af37" stroke-width="2.5"/>
+      <line x1="-6" y1="0" x2="6" y2="0" stroke="#d4af37" stroke-width="3"/>
+    </g>
+    <!-- Blazer collar -->
+    <path d="M30,105 L60,85 L90,105 L95,120 L25,120 Z" fill="#111" />
+    <path d="M45,100 L60,85 L75,100 L60,115 Z" fill="#fff" />
+  </g>
+</svg>

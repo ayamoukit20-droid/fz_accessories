@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <radialGradient id="silkBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff5f7" />
+      <stop offset="60%" stop-color="#fce7ec" />
+      <stop offset="100%" stop-color="#f8d1dc" />
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faecc5" />
+      <stop offset="40%" stop-color="#dfb15b" />
+      <stop offset="80%" stop-color="#aa7c11" />
+      <stop offset="100%" stop-color="#faecc5" />
+    </linearGradient>
+    <radialGradient id="heartStone" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="40%" stop-color="#ffeef2" />
+      <stop offset="100%" stop-color="#fbcfe8" />
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#884d66" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <rect width="500" height="500" fill="url(#silkBg)" rx="16" />
+  <path d="M0,120 Q200,200 350,140 T500,260 L500,500 L0,500 Z" fill="#f8cfd9" opacity="0.3" />
+
+  <!-- Chain -->
+  <path d="M60,0 Q190,250 250,290 Q310,250 440,0" fill="none" stroke="url(#gold)" stroke-width="4" stroke-dasharray="6,3" filter="url(#shadow)" />
+  
+  <!-- Heart Pendant -->
+  <g transform="translate(250, 310)" filter="url(#shadow)">
+    <!-- Bail -->
+    <circle cx="0" cy="-35" r="5" fill="url(#gold)" />
+    <!-- Outer Gold Frame with beads -->
+    <path d="M0,-24 C-20,-48 -60,-24 -60,10 C-60,40 0,72 0,72 C0,72 60,40 60,10 C60,-24 20,-48 0,-24 Z" fill="url(#gold)" stroke="#faecc5" stroke-width="2" />
+    <!-- Inner Opal / Rose Quartz Stone -->
+    <path d="M0,-16 C-15,-36 -46,-18 -46,8 C-46,32 0,56 0,56 C0,56 46,32 46,8 C46,-18 15,-36 0,-16 Z" fill="url(#heartStone)" stroke="#dfb15b" stroke-width="1.5" />
+    <!-- Facet reflections -->
+    <path d="M-15,5 Q0,25 0,45" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.7" stroke-linecap="round"/>
+    <circle cx="0" cy="-2" r="3" fill="#ffffff" />
+  </g>
+</svg>

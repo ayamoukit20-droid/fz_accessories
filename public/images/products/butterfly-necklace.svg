@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <radialGradient id="silkBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff5f7" />
+      <stop offset="60%" stop-color="#fce7ec" />
+      <stop offset="100%" stop-color="#f8d1dc" />
+    </radialGradient>
+    <linearGradient id="goldChain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faecc5" />
+      <stop offset="40%" stop-color="#dfb15b" />
+      <stop offset="80%" stop-color="#aa7c11" />
+      <stop offset="100%" stop-color="#faecc5" />
+    </linearGradient>
+    <filter id="pendantShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#884d66" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <!-- Silk Background -->
+  <rect width="500" height="500" fill="url(#silkBg)" rx="16" />
+  
+  <!-- Subtle silk folds -->
+  <path d="M0,80 Q180,180 320,120 T500,220 L500,500 L0,500 Z" fill="#f8cfd9" opacity="0.35" />
+  <path d="M0,280 Q220,240 380,360 T500,420 L500,500 L0,500 Z" fill="#f5c2ce" opacity="0.25" />
+
+  <!-- Gold Chain draped V-shape -->
+  <path d="M50,0 Q180,260 250,300 Q320,260 450,0" fill="none" stroke="url(#goldChain)" stroke-width="4.5" stroke-linecap="round" stroke-dasharray="7,3" filter="url(#pendantShadow)" />
+  <path d="M50,0 Q180,260 250,300 Q320,260 450,0" fill="none" stroke="#fff9e6" stroke-width="1.5" opacity="0.7" />
+
+  <!-- Butterfly Pendant -->
+  <g transform="translate(250, 310) scale(1.3)" filter="url(#pendantShadow)">
+    <!-- Bail / link -->
+    <circle cx="0" cy="-24" r="5" fill="url(#goldChain)" stroke="#faecc5" stroke-width="1.5" />
+    <circle cx="0" cy="-24" r="2.5" fill="#f8d1dc" />
+
+    <!-- Butterfly Body -->
+    <ellipse cx="0" cy="0" rx="3.5" ry="16" fill="url(#goldChain)" />
+    <!-- Butterfly Antennae -->
+    <path d="M-2,-14 Q-8,-26 -16,-24" fill="none" stroke="url(#goldChain)" stroke-width="1.8" stroke-linecap="round" />
+    <circle cx="-16" cy="-24" r="1.8" fill="#fff9e6" />
+    <path d="M2,-14 Q8,-26 16,-24" fill="none" stroke="url(#goldChain)" stroke-width="1.8" stroke-linecap="round" />
+    <circle cx="16" cy="-24" r="1.8" fill="#fff9e6" />
+
+    <!-- Left Upper Wing (Detailed filigree) -->
+    <path d="M-3,-4 C-15,-28 -52,-28 -48,6 C-46,24 -15,18 -3,4 Z" fill="url(#goldChain)" stroke="#faecc5" stroke-width="1.5" />
+    <path d="M-6,-2 C-18,-18 -42,-18 -38,4 C-36,12 -18,10 -6,2 Z" fill="#fff5d1" opacity="0.4" />
+    <!-- Left Lower Wing -->
+    <path d="M-3,2 C-16,10 -38,20 -30,36 C-22,46 -8,32 -2,12 Z" fill="url(#goldChain)" stroke="#faecc5" stroke-width="1.5" />
+    <path d="M-5,4 C-14,12 -28,20 -22,30 C-16,36 -6,24 -4,10 Z" fill="#fff5d1" opacity="0.4" />
+
+    <!-- Right Upper Wing (Detailed filigree) -->
+    <path d="M3,-4 C15,-28 52,-28 48,6 C46,24 15,18 3,4 Z" fill="url(#goldChain)" stroke="#faecc5" stroke-width="1.5" />
+    <path d="M6,-2 C18,-18 42,-18 38,4 C36,12 18,10 6,2 Z" fill="#fff5d1" opacity="0.4" />
+    <!-- Right Lower Wing -->
+    <path d="M3,2 C16,10 38,20 30,36 C22,46 8,32 2,12 Z" fill="url(#goldChain)" stroke="#faecc5" stroke-width="1.5" />
+    <path d="M5,4 C14,12 28,20 22,30 C16,36 6,24 4,10 Z" fill="#fff5d1" opacity="0.4" />
+
+    <!-- Sparkling Diamond Accents -->
+    <circle cx="0" cy="-6" r="2" fill="#ffffff" />
+    <circle cx="0" cy="0" r="2.5" fill="#ffffff" />
+    <circle cx="0" cy="6" r="2" fill="#ffffff" />
+    <circle cx="-28" cy="-8" r="1.5" fill="#ffffff" />
+    <circle cx="28" cy="-8" r="1.5" fill="#ffffff" />
+  </g>
+</svg>
